@@ -1,4 +1,4 @@
-# system-healthcheck (`v0.1.6`)
+f# system-healthcheck (`v0.1.6`)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Bash](https://img.shields.io/badge/Bash-4.4+-blue.svg)](https://www.gnu.org/software/bash/)
@@ -47,7 +47,7 @@ v0.1.6 is about **trust in the verdict**: correct exit codes in every mode, no f
 - **`DANGER_PORTS_LIST` from the environment**: validated, de-duplicated, hash-map lookup (lists of 150+ ports are fine).
 - **Log files are created with mode `600`** (the report contains usernames, IPs and open ports) and named `system-healthcheck-YYYYmmdd-HHMMSS.log`.
 - **OpenSSH 9.8+ support**: failed logins are also read from `sshd-session` (RHEL 10, Fedora, newer Debian/Ubuntu).
-- **`selftest.sh`**: a 26-check smoke test for the release (see [Testing](#-testing)).
+- **`selftest.sh`**: a 26-check smoke test for the release.
 
 #### ⚠️ Behavior changes (check your automations)
 - `--section` now exits `1` when that section has alerts.
