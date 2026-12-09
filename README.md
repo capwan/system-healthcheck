@@ -1,4 +1,4 @@
-f# system-healthcheck (`v0.1.6`)
+# system-healthcheck (`v0.1.6`)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Bash](https://img.shields.io/badge/Bash-4.4+-blue.svg)](https://www.gnu.org/software/bash/)
